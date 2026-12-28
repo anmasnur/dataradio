@@ -1,0 +1,6 @@
+nama tema: Themes 5
+background : #EDEAE0
+warna list stasiun ⁠radio saat standby : #FFFFFF
+stasiun radio saat di klik/play : #F5F5F5
+bottom menu : #EDEAE0
+mini player : #F2F0E9
