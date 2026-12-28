@@ -1,6 +1,34 @@
-nama tema: Themes 5
-background : #EDEAE0
-warna list stasiun ⁠radio saat standby : #FFFFFF
-stasiun radio saat di klik/play : #F5F5F5
-bottom menu : #EDEAE0
-mini player : #F2F0E9
+Themes 1 (default)
+warna background : #081417
+warna stasiun ⁠radio saat standby : #243b40
+warna stasiun radio saat di klik/play : #456067
+warna bottom menu : #0D2026
+warna mini player : #21454e
+
+Themes 2
+warna background : #EDEAE0
+warna stasiun ⁠radio saat standby : #FFFFFF
+warna stasiun radio saat di klik/play : #F5F5F5
+warna bottom menu : #EDEAE0
+warna mini player : #F2F0E9
+
+Themes 3
+warna background : #2f3136
+warna stasiun ⁠radio saat standby : #35373c
+warna stasiun radio saat di klik/play : #42454a
+warna bottom menu : #292b30
+warna mini player : #4d4f54
+
+Themes 4
+warna background : #40286c
+warna stasiun ⁠radio saat standby : #472f73
+warna stasiun radio saat di klik/play : #563c82
+warna bottom menu : #392265
+⁠warna mini player : #5f4883
+
+Themes 5
+warna background :#001935
+warna stasiun ⁠radio saat standby : #071f3c
+warna stasiun radio saat di klik/play : #172b49
+warna bottom menu : #00142e
+warna mini player : #2c3953
