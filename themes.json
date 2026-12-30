@@ -33,6 +33,14 @@
   },
   {
     "nama tema": "Themes 5",
+    "warna background": "#ffb6c1",
+    "warna stasiun ⁠radio saat standby": "#ffc9d0",
+    "warna stasiun radio saat di klik/play": "#ffedef",
+    "warna bottom menu": "#f1a9b4",
+    "warna mini player": "#ffc3cb"
+  },
+  {
+    "nama tema": "Themes 6",
     "warna background": "#001935",
     "warna stasiun ⁠radio saat standby": "#071f3c",
     "warna stasiun radio saat di klik/play": "#172b49",
