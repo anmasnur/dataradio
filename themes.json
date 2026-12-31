@@ -13,8 +13,7 @@
     "warna stasiun ⁠radio saat standby": "#FFFFFF",
     "warna stasiun radio saat di klik/play": "#F5F5F5",
     "warna bottom menu": "#EDEAE0",
-    "warna mini player": "#F2F0E9",
-    "gambar menu utama mengikuti file pada": "https://github.com/anmasnur/dataradio/blob/main/themes2.webp"
+    "warna mini player": "#F2F0E9"
   },
   {
     "nama tema": "Themes 3",
@@ -22,8 +21,7 @@
     "warna stasiun ⁠radio saat standby": "#35373c",
     "warna stasiun radio saat di klik/play": "#42454a",
     "warna bottom menu": "#292b30",
-    "warna mini player": "#4d4f54",
-    "gambar menu utama mengikuti file pada": "https://github.com/anmasnur/dataradio/blob/main/themes3.webp"
+    "warna mini player": "#4d4f54"
   },
   {
     "nama tema": "Themes 4",
@@ -31,8 +29,7 @@
     "warna stasiun ⁠radio saat standby": "#472f73",
     "warna stasiun radio saat di klik/play": "#563c82",
     "warna bottom menu": "#392265",
-    "⁠warna mini player": "#5f4883",
-    "gambar menu utama mengikuti file pada": "https://github.com/anmasnur/dataradio/blob/main/themes4.webp"
+    "⁠warna mini player": "#5f4883"
   },
   {
     "nama tema": "Themes 5",
@@ -40,8 +37,7 @@
     "warna stasiun ⁠radio saat standby": "#ffc9d0",
     "warna stasiun radio saat di klik/play": "#ffedef",
     "warna bottom menu": "#f1a9b4",
-    "warna mini player": "#ffc3cb",
-    "gambar menu utama mengikuti file pada": "https://github.com/anmasnur/dataradio/blob/main/themes5.webp"
+    "warna mini player": "#ffc3cb"
   },
   {
     "nama tema": "Themes 6",
@@ -49,7 +45,6 @@
     "warna stasiun ⁠radio saat standby": "#071f3c",
     "warna stasiun radio saat di klik/play": "#172b49",
     "warna bottom menu": "#00142e",
-    "warna mini player": "#2c3953",
-    "gambar menu utama mengikuti file pada": "https://github.com/anmasnur/dataradio/blob/main/themes6.webp"
+    "warna mini player": "#2c3953"
   }
 ]
